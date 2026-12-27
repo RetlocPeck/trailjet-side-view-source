@@ -1,6 +1,6 @@
 # Source of Trailjet's aircraft side views
 
-[Trailjet](https://trailjet.app/) for Android includes side views of airliners rendered from
+[Trailjet](https://trailjet.app/) for Android and iPhone includes side views of airliners rendered from
 [FlightGear](https://www.flightgear.org/) community models, under the GNU General Public License.
 This repository publishes their complete corresponding source.
 
